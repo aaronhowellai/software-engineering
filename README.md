@@ -1,6 +1,6 @@
 # Software Engineering
 
-Collection of hands-on exercises and code katas grouped by topic.
+Collection of hands-on software engineering & computer science exercises (fundamentals to advanced), labs and code katas grouped by topic.
 
 ## Networking
 
