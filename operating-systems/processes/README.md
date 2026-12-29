@@ -1,6 +1,6 @@
 # Simple Process Execution (Linux VM Lab)
 
-I completed this exercise alongside **Section 3/10 ("The Anatomy of a Process")**, lesson **"Simple Process Execution"**, in Hussein Nasser's *Fundamentals of Operating Systems* course. I spun up a local Ubuntu 26.04.1 LTS (`aarch64`) virtual machine on macOS using **Multipass** so I could inspect real Linux kernel structures (`/proc`), compile C down to ARM64 assembly and an ELF binary, and step through CPU registers and the Program Counter (`pc`) in **GDB**.
+I completed this exercise alongside **Section 3/10 ("The Anatomy of a Process")**, lesson **"Simple Process Execution"**, in Hussein Nasser's [*Fundamentals of Operating Systems*](https://www.udemy.com/course/fundamentals-of-operating-systems/) course. I spun up a local Ubuntu 26.04.1 LTS (`aarch64`) virtual machine on macOS using **Multipass** so I could inspect real Linux kernel structures (`/proc`), compile C down to ARM64 assembly and an ELF binary, and step through CPU registers and the Program Counter (`pc`) in **GDB**.
 
 ## What I Built & Explored
 
